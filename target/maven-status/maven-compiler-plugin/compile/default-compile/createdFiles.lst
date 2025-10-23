@@ -1,0 +1,7 @@
+pageObjects/LoginPage.class
+utils/JsonDataReader$1.class
+pageObjects/ProductCatalogue.class
+utils/JsonDataReader.class
+pageObjects/LoginPage1.class
+utils/ConfigReader.class
+abstractComponents/AbstractComponent.class

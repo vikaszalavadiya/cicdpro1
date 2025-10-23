@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" verbose="0">
+  <listeners>
+    <listener class-name="listeners.Listeners"/>
+    <listener class-name="listeners.RetryListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)" verbose="0">
+    <classes>
+      <class name="testCases.LoginTest4">
+        <methods>
+          <include name="tearDown"/>
+          <include name="loginTest1"/>
+          <include name="LunchApplication"/>
+          <include name="loginTest2"/>
+        </methods>
+      </class> <!-- testCases.LoginTest4 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
